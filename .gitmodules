@@ -1,0 +1,3 @@
+[submodule "lib/DeepNestSharp"]
+	path = lib/DeepNestSharp
+	url = https://github.com/9swampy/DeepNestSharp
