@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CutNest.Core\CutNest.Core.csproj" />
+    <ProjectReference Include="..\CutNest.Infrastructure.Sql\CutNest.Infrastructure.Sql.csproj" />
+    <ProjectReference Include="..\CutNest.WinFormsUI\CutNest.WinFormsUI.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget> <!-- AutoCAD is 64-bit -->
+	<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+	<CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies> <!-- ensure transitive + runtime assets get copied -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Data\**" />
+    <EmbeddedResource Remove="Data\**" />
+    <None Remove="Data\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.4" />
+    <PackageReference Include="netDxf" Version="2023.11.10" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<None Include="$(NuGetPackageRoot)microsoft.data.sqlclient\**\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll" CopyToOutputDirectory="PreserveNewest" Link="Microsoft.Data.SqlClient.SNI.dll" />
+  </ItemGroup>
+
+
+	<ItemGroup>
+    <ProjectReference Include="..\CutNest.Core\CutNest.Core.csproj" />
+    <ProjectReference Include="..\CutNest.Infrastructure.Sql\CutNest.Infrastructure.Sql.csproj" />
+    <ProjectReference Include="..\CutNest.WinFormsUI\CutNest.WinFormsUI.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="accoremgd">
+      <HintPath>..\..\..\Program Files\Autodesk\AutoCAD 2026\accoremgd.dll</HintPath>
+    </Reference>
+    <Reference Include="Acdbmgd">
+      <HintPath>..\..\..\Program Files\Autodesk\AutoCAD 2026\acdbmgd.dll</HintPath>
+    </Reference>
+    <Reference Include="Acmgd">
+      <HintPath>..\..\..\Program Files\Autodesk\AutoCAD 2026\acmgd.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

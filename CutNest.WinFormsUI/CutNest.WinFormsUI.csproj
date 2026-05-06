@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+	<UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CutNest.Core\CutNest.Core.csproj" />
+    <ProjectReference Include="..\CutNest.Infrastructure.Sql\CutNest.Infrastructure.Sql.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="CutNestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ExportFormatForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NestingSettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="QueueForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+
+</Project>

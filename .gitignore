@@ -1,0 +1,54 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NuGet
+packages/
+*.nupkg
+
+# C# secrets and local config overrides
+App.config.local
+*.local.config
+appsettings.local.json
+secrets.json
+
+# SQL Server database files (if ever local)
+*.mdf
+*.ldf
+*.db
+
+# Compiled DLL output (keep minkowski.dll since it's a vendored dependency)
+# bin/ already covers most of this
+
+# AutoCAD artifacts
+*.bak
+*.dwl
+*.dwl2
+
+# Confidential — internal-only legacy documents (never publish)
+GoldenLaserProject(Journal ).csv
+CutWindow Presentation.pptx
+CutWindow FuturePrompts.txt
+CutWindow Codebases_Summary.txt
+CutWindow Documentation.txt
+CutWindow GuidingPrinciples.txt
+CutWindow README.md
+CutWindow README.txt
+
+# Local publication planning + AI session helpers (internal only)
+_publish_plan.md
+_voice_session_template.md
+_audit_plan.md
+_pptx_review/

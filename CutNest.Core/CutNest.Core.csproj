@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="minkowski.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DeepNestSharp-master\Clipper.Core\Clipper.Core.csproj" />
+    <ProjectReference Include="..\..\DeepNestSharp-master\DeepNestLib.Core\DeepNestLib.Core.csproj" />
+    <ProjectReference Include="..\..\DeepNestSharp-master\MinkowskiWrapper.Core\MinkowskiWrapper.Core.csproj" />
+    <ProjectReference Include="..\..\O2BToDxfConverter\O2BToDxfConverter\O2BToDxfConverter.csproj" />
+  </ItemGroup>
+
+</Project>
