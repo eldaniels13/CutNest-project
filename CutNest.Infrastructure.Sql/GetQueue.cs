@@ -23,7 +23,7 @@ namespace CutNest.Infrastructure.Sql
             DataTable dt_all = new DataTable();
             try
             {
-                using (var con = new SqlConnection(Properties.SqlSettings.Default.ConnectToLaserDev))
+                using (var con = new SqlConnection(SqlConfig.ConnectionString))
                 using (var cmd = new SqlCommand("proc_GetQueueParts", con))
                 using (var da = new SqlDataAdapter(cmd))
                 {
