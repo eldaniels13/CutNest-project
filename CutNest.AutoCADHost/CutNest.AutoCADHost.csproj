@@ -1,6 +1,11 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
+    <!-- Override at command line: dotnet build -p:AutoCADInstallDir="C:\Program Files\Autodesk\AutoCAD 2025" -->
+    <AutoCADInstallDir Condition="'$(AutoCADInstallDir)' == ''">C:\Program Files\Autodesk\AutoCAD 2026</AutoCADInstallDir>
+  </PropertyGroup>
+
+  <PropertyGroup>
     <OutputType>Library</OutputType>
     <TargetFramework>net8.0-windows</TargetFramework>
     <Nullable>enable</Nullable>
@@ -36,13 +41,16 @@
 
   <ItemGroup>
     <Reference Include="accoremgd">
-      <HintPath>..\..\..\Program Files\Autodesk\AutoCAD 2026\accoremgd.dll</HintPath>
+      <HintPath>$(AutoCADInstallDir)\accoremgd.dll</HintPath>
+      <Private>false</Private>
     </Reference>
     <Reference Include="Acdbmgd">
-      <HintPath>..\..\..\Program Files\Autodesk\AutoCAD 2026\acdbmgd.dll</HintPath>
+      <HintPath>$(AutoCADInstallDir)\acdbmgd.dll</HintPath>
+      <Private>false</Private>
     </Reference>
     <Reference Include="Acmgd">
-      <HintPath>..\..\..\Program Files\Autodesk\AutoCAD 2026\acmgd.dll</HintPath>
+      <HintPath>$(AutoCADInstallDir)\acmgd.dll</HintPath>
+      <Private>false</Private>
     </Reference>
   </ItemGroup>
 

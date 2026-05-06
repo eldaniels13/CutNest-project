@@ -13,10 +13,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\DeepNestSharp-master\Clipper.Core\Clipper.Core.csproj" />
-    <ProjectReference Include="..\..\DeepNestSharp-master\DeepNestLib.Core\DeepNestLib.Core.csproj" />
-    <ProjectReference Include="..\..\DeepNestSharp-master\MinkowskiWrapper.Core\MinkowskiWrapper.Core.csproj" />
-    <ProjectReference Include="..\..\O2BToDxfConverter\O2BToDxfConverter\O2BToDxfConverter.csproj" />
+    <ProjectReference Include="..\lib\DeepNestSharp\Clipper.Core\Clipper.Core.csproj" />
+    <ProjectReference Include="..\lib\DeepNestSharp\DeepNestLib.Core\DeepNestLib.Core.csproj" />
+    <ProjectReference Include="..\lib\DeepNestSharp\MinkowskiWrapper.Core\MinkowskiWrapper.Core.csproj" />
+    <ProjectReference Include="..\lib\O2BToDxfConverter\O2BToDxfConverter.csproj" />
   </ItemGroup>
 
 </Project>
