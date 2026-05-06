@@ -3,19 +3,18 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36121.58
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeepNestLib.Core", "..\DeepNestSharp-master\DeepNestLib.Core\DeepNestLib.Core.csproj", "{EB6F211F-F13C-3E3E-0458-2996F8203AF8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeepNestLib.Core", "lib\DeepNestSharp\DeepNestLib.Core\DeepNestLib.Core.csproj", "{EB6F211F-F13C-3E3E-0458-2996F8203AF8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinkowskiWrapper.Core", "..\DeepNestSharp-master\MinkowskiWrapper.Core\MinkowskiWrapper.Core.csproj", "{D2802D44-882A-C952-3581-1AF00D3407EE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinkowskiWrapper.Core", "lib\DeepNestSharp\MinkowskiWrapper.Core\MinkowskiWrapper.Core.csproj", "{D2802D44-882A-C952-3581-1AF00D3407EE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clipper.Core", "..\DeepNestSharp-master\Clipper.Core\Clipper.Core.csproj", "{0B63EEBE-DC61-924E-DE28-9039E28C5633}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clipper.Core", "lib\DeepNestSharp\Clipper.Core\Clipper.Core.csproj", "{0B63EEBE-DC61-924E-DE28-9039E28C5633}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
 	ProjectSection(SolutionItems) = preProject
-		..\DeepNestSharp-master\MinkowskiDlls\minkowski.dll = ..\DeepNestSharp-master\MinkowskiDlls\minkowski.dll
-		..\DeepNestSharp-master\MinkowskiDlls\minkowski_x64.dll = ..\DeepNestSharp-master\MinkowskiDlls\minkowski_x64.dll
+		CutNest.Core\minkowski.dll = CutNest.Core\minkowski.dll
 	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "O2BToDxfConverter", "..\O2BToDxfConverter\O2BToDxfConverter\O2BToDxfConverter.csproj", "{F9AD43C5-5ED0-09F4-921B-85EE68C48DFC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "O2BToDxfConverter", "lib\O2BToDxfConverter\O2BToDxfConverter.csproj", "{F9AD43C5-5ED0-09F4-921B-85EE68C48DFC}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CutNest.Core", "CutNest.Core\CutNest.Core.csproj", "{C1E6E7C3-5FA4-49F2-B55C-1D1D601C38FB}"
 EndProject
